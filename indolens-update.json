@@ -2,10 +2,10 @@
   "schema_version": 1,
   "app_id": "com.indolens.indolens_app",
   "version_name": "1.1.8",
-  "build_number": 32,
-  "download_url": "https://indolenssolutions.github.io/indolens-android-updates/indolens-1.1.8-32.apk",
-  "sha256": "e6def56bc72841065c49eaf96b3b3fce335f0733a65a676a3ec26cffedb58a93",
+  "build_number": 33,
+  "download_url": "https://indolenssolutions.github.io/indolens-android-updates/indolens-1.1.8-33.apk",
+  "sha256": "77791a0e67151e29c0429ed11b42fbe28f55603b7740aa8c30f5638f918729e9",
   "mandatory": false,
-  "release_notes": "Merge pull request #17 from indolenssolutions/feat/pre-golive-batch",
-  "published_at": "2026-11-06T13:18:57Z"
+  "release_notes": "Merge pull request #20 from indolenssolutions/feat/razorpay-checkout",
+  "published_at": "2026-12-03T07:33:35Z"
 }
